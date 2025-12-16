@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizon Journeys - Home</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Cormorant+Garamond:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --travel-dark: #151F2E;
+            --travel-accent: #0096C7;
+            --travel-light: #EBF7F9;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--travel-dark);
+            background-color: #FFFFFF;
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(rgba(21, 31, 46, 0.4), rgba(21, 31, 46, 0.4)),
+                url('https://picsum.photos/1600/1000?travel,beach,tropical');
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+        }
+
+        /* Styling for an eye-catching featured card on hover */
+        .featured-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 150, 199, 0.3);
+            border-bottom: 4px solid var(--travel-accent);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-md">
+        <div class="max-w-7xl mx-auto px-8 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-serif font-bold tracking-wider text-[var(--travel-dark)]">
+                Horizon.<span class="text-[var(--travel-accent)]">Travel</span>
+            </a>
+
+            <nav class="hidden md:flex space-x-10 items-center">
+                <a href="about.html"
+                    class="text-[var(--travel-dark)] font-medium uppercase text-sm tracking-wider hover:text-[var(--travel-accent)] transition duration-300">
+                    About Us
+                </a>
+                <a href="destinations.html"
+                    class="text-[var(--travel-dark)] font-medium uppercase text-sm tracking-wider hover:text-[var(--travel-accent)] transition duration-300">
+                    Destinations
+                </a>
+                <a href="contact.html"
+                    class="px-6 py-2 bg-[var(--travel-accent)] text-white rounded-full font-semibold shadow-lg hover:bg-[var(--travel-dark)] transition duration-300">
+                    Book Now
+                </a>
+            </nav>
+
+            <button id="mobile-menu-button" class="md:hidden text-[var(--travel-dark)]">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7">
+                    </path>
+                </svg>
+            </button>
+        </div>
+
+        <nav id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <a href="index.html"
+                class="block py-3 px-8 text-[var(--travel-dark)] hover:bg-[var(--travel-light)] uppercase tracking-wider">Home</a>
+            <a href="about.html"
+                class="block py-3 px-8 text-[var(--travel-dark)] hover:bg-[var(--travel-light)] uppercase tracking-wider">About
+                Us</a>
+            <a href="destinations.html"
+                class="block py-3 px-8 text-[var(--travel-dark)] hover:bg-[var(--travel-light)] uppercase tracking-wider">Destinations</a>
+            <a href="contact.html"
+                class="block py-3 px-8 bg-[var(--travel-accent)] text-white font-bold hover:bg-[var(--travel-dark)]">Book
+                Your Trip</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero-bg flex items-center justify-center text-center" style="height: 90vh;">
+            <div class="relative text-center text-white p-6 max-w-5xl mx-auto">
+                <p class="text-xl md:text-2xl uppercase tracking-[0.2em] font-light mb-4">Discover Your Next Horizon</p>
+                <h1 class="text-6xl md:text-8xl font-serif font-bold leading-tight mb-8 drop-shadow-md">
+                    Travel Beyond the Map.
+                </h1>
+                <div class="mt-12 bg-white p-2 rounded-full shadow-2xl flex items-center max-w-2xl mx-auto">
+                    <input type="text" placeholder="Where do you want to go? (e.g., Bali, Alps)"
+                        class="w-full p-3 md:p-4 text-lg text-[var(--travel-dark)] placeholder-gray-500 rounded-full focus:outline-none" />
+                    <a href="destinations.html"
+                        class="px-6 py-3 bg-[var(--travel-accent)] text-white rounded-full font-semibold hover:bg-[var(--travel-dark)] transition duration-300">
+                        Search
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <section class="py-32 bg-[var(--travel-light)] text-center">
+            <div class="max-w-7xl mx-auto px-8">
+                <h2 class="text-5xl font-serif font-bold mb-4 text-[var(--travel-dark)]">Featured Expeditions</h2>
+                <p class="text-lg text-[var(--travel-dark)]/70 mb-16 max-w-3xl mx-auto">
+                    Explore our most popular and highly curated trips for the season.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <a href="destinations.html"
+                        class="bg-white rounded-lg shadow-xl overflow-hidden destination-card featured-card transition duration-300">
+                        <img src="https://picsum.photos/400/300?alps,mountain" alt="Majestic Alps"
+                            class="w-full h-64 object-cover" />
+                        <div class="p-6">
+                            <h3 class="text-2xl font-serif font-bold mb-2 text-[var(--travel-dark)]">The Majestic Alps
+                            </h3>
+                            <p class="text-sm text-[var(--travel-dark)]/70 mb-4 line-clamp-2">Hiking, clean air, and
+                                pristine lakes across Switzerland and Austria.</p>
+                            <span class="text-lg font-bold text-[var(--travel-accent)]">$4,500*</span>
+                        </div>
+                    </a>
+                    <a href="destinations.html"
+                        class="bg-white rounded-lg shadow-xl overflow-hidden destination-card featured-card transition duration-300">
+                        <img src="https://picsum.photos/400/300?kyoto,temple" alt="Kyoto"
+                            class="w-full h-64 object-cover" />
+                        <div class="p-6">
+                            <h3 class="text-2xl font-serif font-bold mb-2 text-[var(--travel-dark)]">Kyoto Cultural
+                                Trail</h3>
+                            <p class="text-sm text-[var(--travel-dark)]/70 mb-4 line-clamp-2">A serene journey through
+                                temples, bamboo forests, and traditional Japanese gardens.</p>
+                            <span class="text-lg font-bold text-[var(--travel-accent)]">$3,200*</span>
+                        </div>
+                    </a>
+                    <a href="destinations.html"
+                        class="bg-white rounded-lg shadow-xl overflow-hidden destination-card featured-card transition duration-300">
+                        <img src="https://picsum.photos/400/300?portugal,coast" alt="Coastal Portugal"
+                            class="w-full h-64 object-cover" />
+                        <div class="p-6">
+                            <h3 class="text-2xl font-serif font-bold mb-2 text-[var(--travel-dark)]">Coastal Portugal
+                            </h3>
+                            <p class="text-sm text-[var(--travel-dark)]/70 mb-4 line-clamp-2">Surf, sun, and stunning
+                                seaside towns from Lisbon to the Algarve coast.</p>
+                            <span class="text-lg font-bold text-[var(--travel-accent)]">$2,800*</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="mt-16">
+                    <a href="destinations.html"
+                        class="inline-block px-10 py-4 border-2 border-[var(--travel-accent)] text-[var(--travel-accent)] font-semibold rounded-full hover:bg-[var(--travel-accent)] hover:text-white transition duration-300">
+                        See All Packages
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[var(--travel-dark)] text-white/70 py-12">
+        <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-4 gap-10 text-center md:text-left">
+            <div>
+                <h4 class="text-2xl font-serif font-bold mb-4 text-white">Horizon.</h4>
+                <p class="text-sm">Bespoke travel planning for the modern explorer.</p>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-3 uppercase tracking-wider text-[var(--travel-accent)]">Explore</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="about.html" class="hover:text-[var(--travel-accent)]">About Us</a></li>
+                    <li><a href="destinations.html" class="hover:text-[var(--travel-accent)]">Destinations</a></li>
+                    <li><a href="contact.html" class="hover:text-[var(--travel-accent)]">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-3 uppercase tracking-wider text-[var(--travel-accent)]">Legal</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-[var(--travel-accent)]">Terms of Service</a></li>
+                    <li><a href="#" class="hover:text-[var(--travel-accent)]">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="md:col-span-1">
+                <h4 class="font-semibold mb-3 uppercase tracking-wider text-[var(--travel-accent)]">Newsletter</h4>
+                <form class="flex flex-col space-y-3">
+                    <input type="email" placeholder="Email Address"
+                        class="p-3 border border-gray-700 rounded-sm bg-gray-800 text-white focus:border-[var(--travel-accent)] focus:ring-[var(--travel-accent)]" />
+                    <button type="submit"
+                        class="py-3 bg-[var(--travel-accent)] text-[var(--travel-dark)] font-semibold rounded-sm hover:bg-white transition duration-300">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="text-center text-xs text-white/50 mt-10">
+            &copy; 2025 Horizon Journeys. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', function () {
+            var menu = document.getElementById('mobile-menu');
+            var icon = this.querySelector('svg');
+
+            menu.classList.toggle('hidden');
+
+            // Toggle icon from hamburger to X
+            if (menu.classList.contains('hidden')) {
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>';
+            } else {
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>';
+            }
+        });
+    </script>
+</body>
+
+</html>

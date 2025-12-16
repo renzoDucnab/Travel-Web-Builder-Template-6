@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizon Journeys - About Us</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Cormorant+Garamond:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --travel-dark: #151F2E; --travel-accent: #0096C7; --travel-light: #EBF7F9; }
+        body { font-family: 'Montserrat', sans-serif; color: var(--travel-dark); background-color: #FFFFFF; }
+    </style>
+</head>
+<body>
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-md">
+        <div class="max-w-7xl mx-auto px-8 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-serif font-bold tracking-wider text-[var(--travel-dark)]">
+                Horizon.<span class="text-[var(--travel-accent)]">Travel</span>
+            </a>
+            <nav class="hidden md:flex space-x-10 items-center">
+                <a href="about.html" class="text-[var(--travel-accent)] font-medium uppercase text-sm tracking-wider hover:text-[var(--travel-accent)] transition duration-300 underline underline-offset-8">About Us</a>
+                <a href="destinations.html" class="text-[var(--travel-dark)] font-medium uppercase text-sm tracking-wider hover:text-[var(--travel-accent)] transition duration-300">Destinations</a>
+                <a href="contact.html" class="px-6 py-2 bg-[var(--travel-accent)] text-white rounded-full font-semibold shadow-lg hover:bg-[var(--travel-dark)] transition duration-300">Book Now</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden text-[var(--travel-dark)]"><svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg></button>
+        </div>
+        <nav id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <a href="index.html" class="block py-3 px-8 text-[var(--travel-dark)] hover:bg-[var(--travel-light)] uppercase tracking-wider">Home</a>
+            <a href="about.html" class="block py-3 px-8 bg-[var(--travel-light)] text-[var(--travel-accent)] font-bold uppercase tracking-wider">About Us</a>
+            <a href="destinations.html" class="block py-3 px-8 text-[var(--travel-dark)] hover:bg-[var(--travel-light)] uppercase tracking-wider">Destinations</a>
+            <a href="contact.html" class="block py-3 px-8 bg-[var(--travel-accent)] text-white font-bold hover:bg-[var(--travel-dark)]">Book Your Trip</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="py-24 bg-[var(--travel-light)] text-center">
+            <h1 class="text-6xl font-serif font-bold mb-4 text-[var(--travel-accent)]">Our Story</h1>
+            <p class="text-xl text-[var(--travel-dark)]/70 max-w-3xl mx-auto">
+                We believe travel should be transformative, not just transactional.
+            </p>
+        </section>
+
+        <section class="py-32 bg-white">
+            <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="text-sm font-semibold uppercase tracking-widest text-[var(--travel-accent)]">THE HORIZON PROMISE</span>
+                    <h2 class="text-4xl font-serif font-bold mt-2 mb-6 leading-snug text-[var(--travel-dark)]">
+                        Curated Journeys, Unforgettable Moments.
+                    </h2>
+                    <p class="text-[var(--travel-dark)]/80 text-lg mb-6 leading-relaxed">
+                        Horizon Journeys was founded by a team of global nomads frustrated by impersonal package tours. Our mission is to reconnect travelers with the authentic heart of each destination through meticulously planned, personalized itineraries, focusing on sustainability and local culture.
+                    </p>
+                    <p class="text-[var(--travel-dark)]/60 italic">
+                        "The world is a book and those who do not travel read only one page." - St. Augustine
+                    </p>
+                    <a href="contact.html" class="mt-8 inline-block px-8 py-3 bg-[var(--travel-dark)] text-white rounded-full font-semibold hover:bg-[var(--travel-accent)] transition duration-300">
+                        Meet Our Team
+                    </a>
+                </div>
+                <div>
+                    <img src="https://picsum.photos/800/600?travel,compass,team" alt="Travel team working" 
+                         class="w-full h-auto rounded-lg shadow-xl border-4 border-[var(--travel-accent)]"/>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-32 bg-[var(--travel-light)]">
+            <h2 class="text-4xl font-serif font-bold text-center mb-16">Why Choose Horizon?</h2>
+            <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="text-center p-6">
+                    <div class="text-5xl text-[var(--travel-accent)] mb-4 mx-auto w-16 h-16 flex items-center justify-center rounded-full bg-white shadow-lg">✈️</div>
+                    <h3 class="text-xl font-semibold mb-2">Expert Planning</h3>
+                    <p class="text-sm text-[var(--travel-dark)]/70">Decades of combined experience crafting bespoke itineraries worldwide.</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="text-5xl text-[var(--travel-accent)] mb-4 mx-auto w-16 h-16 flex items-center justify-center rounded-full bg-white shadow-lg">🛎️</div>
+                    <h3 class="text-xl font-semibold mb-2">24/7 Support</h3>
+                    <p class="text-sm text-[var(--travel-dark)]/70">Personal concierge service available globally for peace of mind.</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="text-5xl text-[var(--travel-accent)] mb-4 mx-auto w-16 h-16 flex items-center justify-center rounded-full bg-white shadow-lg">🍃</div>
+                    <h3 class="text-xl font-semibold mb-2">Sustainable Focus</h3>
+                    <p class="text-sm text-[var(--travel-dark)]/70">Committed to ethical tourism and carbon-offsetting every journey.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[var(--travel-dark)] text-white/70 py-12">
+        <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-4 gap-10 text-center md:text-left">
+            <div><h4 class="text-2xl font-serif font-bold mb-4 text-white">Horizon.</h4><p class="text-sm">Bespoke travel planning for the modern explorer.</p></div>
+            <div><h4 class="font-semibold mb-3 uppercase tracking-wider text-[var(--travel-accent)]">Explore</h4><ul class="space-y-2 text-sm"><li><a href="about.html" class="hover:text-[var(--travel-accent)]">About Us</a></li><li><a href="destinations.html" class="hover:text-[var(--travel-accent)]">Destinations</a></li><li><a href="contact.html" class="hover:text-[var(--travel-accent)]">Contact</a></li></ul></div>
+            <div><h4 class="font-semibold mb-3 uppercase tracking-wider text-[var(--travel-accent)]">Legal</h4><ul class="space-y-2 text-sm"><li><a href="#" class="hover:text-[var(--travel-accent)]">Terms of Service</a></li><li><a href="#" class="hover:text-[var(--travel-accent)]">Privacy Policy</a></li></ul></div>
+            <div class="md:col-span-1"><h4 class="font-semibold mb-3 uppercase tracking-wider text-[var(--travel-accent)]">Newsletter</h4><form class="flex flex-col space-y-3"><input type="email" placeholder="Email Address" class="p-3 border border-gray-700 rounded-sm bg-gray-800 text-white focus:border-[var(--travel-accent)] focus:ring-[var(--travel-accent)]"/><button type="submit" class="py-3 bg-[var(--travel-accent)] text-[var(--travel-dark)] font-semibold rounded-sm hover:bg-white transition duration-300">Subscribe</button></form></div>
+        </div>
+        <div class="text-center text-xs text-white/50 mt-10">&copy; 2025 Horizon Journeys. All rights reserved.</div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            var menu = document.getElementById('mobile-menu');
+            var icon = this.querySelector('svg');
+            menu.classList.toggle('hidden');
+            if (menu.classList.contains('hidden')) {
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>';
+            } else {
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>';
+            }
+        });
+    </script>
+</body>
+</html>
